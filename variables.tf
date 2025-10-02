@@ -69,6 +69,12 @@ variable "mysql_database" {
   default     = "mysql-db-rm558410"
 }
 
+variable "mysql_database_2" {
+  type        = string
+  description = "Nome do segundo banco MySQL"
+  default     = "appdb2"
+}
+
 variable "webapp_name" {
   type        = string
   description = "Nome do WebApp"
